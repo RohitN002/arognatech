@@ -125,9 +125,9 @@ export function Navbar() {
                   {link.name}
                 </Link>
               ))}
-              <button className="mt-4 px-5 py-3 rounded-xl bg-primary text-white font-medium shadow-lg w-full">
+              {/* <button className="mt-4 px-5 py-3 rounded-xl bg-primary text-white font-medium shadow-lg w-full">
                 Get Started
-              </button>
+              </button> */}
             </div>
           </motion.div>
         )}
