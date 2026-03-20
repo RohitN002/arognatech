@@ -47,7 +47,7 @@ export function Navbar() {
             <Hexagon className="w-8 h-8 text-primary fill-primary/20" />
           </motion.div>
           <span className="text-xl font-bold tracking-tight">
-            Arogna <span className="text-primary">Tech</span>
+            Arogna <span className="text-primary">Technologies</span>
           </span>
         </Link>
 
@@ -78,13 +78,13 @@ export function Navbar() {
           
           <div className="flex items-center gap-4 pl-4 border-l border-border">
             <ThemeToggle />
-            <motion.button
+            {/* <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-5 py-2.5 rounded-full bg-primary text-white font-medium text-sm shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)] transition-shadow"
             >
               Get Started
-            </motion.button>
+            </motion.button> */}
           </div>
         </nav>
 
