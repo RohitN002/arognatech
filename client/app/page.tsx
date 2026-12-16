@@ -379,7 +379,7 @@ export default function Home() {
                   </Magnetic>
                   <Magnetic strength={0.2}>
                     <Link 
-                      href="mailto:hello@Roanix.tech"
+                      href="mailto:roanixtechnologies@gmail.com"
                       className="flex-1 flex items-center justify-center gap-4 bg-foreground text-background dark:bg-zinc-800 dark:text-white p-8 rounded-4xl font-black text-2xl hover:scale-105 transition-all shadow-xl"
                     >
                       <Mail className="w-8 h-8" />

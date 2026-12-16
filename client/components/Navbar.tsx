@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, Hexagon } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
-
+import logo from "../public/logo.png"
 const NAV_LINKS = [
   { name: "Home", href: "/" },
   { name: "Products", href: "/products" },
@@ -44,7 +44,8 @@ export function Navbar() {
             whileHover={{ rotate: 90 }}
             transition={{ type: "spring", stiffness: 200, damping: 10 }}
           >
-            <Hexagon className="w-8 h-8 text-primary fill-primary/20" />
+            {/* <Hexagon className="w-8 h-8 text-primary fill-primary/20" /> */}
+            <img src={logo.src} alt="Logo" className="w-8 h-8 text-primary fill-primary/20" />
           </motion.div>
           <span className="text-xl font-bold tracking-tight">
             Roanix <span className="text-primary">Technologies</span>
