@@ -37,7 +37,7 @@ const staggerContainer = {
 const products = [
   {
     id: "billing",
-    title: "Arogna Billing",
+    title: "Roanix Billing",
     subtitle: "High-Speed Industrial Billing",
     description: "The fastest billing engine for modern commerce. Engineered for high-volume transactions, automated tax compliance, and zero-latency performance.",
     icon: <Calculator className="w-12 h-12" />,
@@ -52,7 +52,7 @@ const products = [
   },
   {
     id: "erp",
-    title: "Arogna Enterprise ERP",
+    title: "Roanix Enterprise ERP",
     subtitle: "All-in-One Industrial OS",
     description: "A unified ecosystem to manage your entire business. From lead capture to balance sheet, every module talks to each other in real-time.",
     icon: <Layers className="w-12 h-12" />,
@@ -112,7 +112,7 @@ export default function Products() {
             transition={{ delay: 1, duration: 0.8 }}
             className="text-xl md:text-2xl text-foreground/60 max-w-4xl mx-auto leading-relaxed font-medium"
           >
-            Arogna&apos;s product suite is engineered to replace legacy bloat with high-performance digital ecosystems. Billing, Enterprise ERP, and everything in between.
+            Roanix&apos;s product suite is engineered to replace legacy bloat with high-performance digital ecosystems. Billing, Enterprise ERP, and everything in between.
           </motion.p>
         </div>
       </section>
@@ -229,7 +229,7 @@ export default function Products() {
       <section className="py-40 px-4 md:px-8 relative overflow-hidden bg-primary">
           <div className="absolute inset-0 bg-grid-white/[0.05] bg-size-[4rem_4rem] pointer-events-none" />
           <div className="max-w-6xl mx-auto text-center relative z-10 text-white">
-            <h2 className="text-4xl md:text-8xl font-black mb-8 tracking-tighter">Scale with Arogna.</h2>
+            <h2 className="text-4xl md:text-8xl font-black mb-8 tracking-tighter">Scale with Roanix.</h2>
             <p className="text-xl md:text-2xl text-white/70 mb-16 max-w-3xl mx-auto font-medium">
               We don&apos;t just sell software. We engineer unfair advantages for our partners. Limited onboarding slots for Q3 2026.
             </p>
@@ -280,7 +280,7 @@ export default function Products() {
                     </Magnetic>
                     <Magnetic strength={0.2}>
                       <Link 
-                        href="mailto:hello@arogna.tech"
+                        href="mailto:hello@Roanix.tech"
                         className="flex-1 flex items-center justify-center gap-4 bg-white/10 backdrop-blur-md border border-white/30 text-white p-8 rounded-4xl font-black text-2xl hover:scale-105 transition-all shadow-xl"
                       >
                         <Mail className="w-8 h-8" />

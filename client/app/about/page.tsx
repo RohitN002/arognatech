@@ -37,7 +37,7 @@ const storyTimeline = [
   {
     year: "Early 2026",
     title: "The Genesis",
-    description: "Arogna was born from a singular vision: to bridge the gap between rapid startup innovation and mission-critical industrial reliability."
+    description: "Roanix was born from a singular vision: to bridge the gap between rapid startup innovation and mission-critical industrial reliability."
   },
   {
     year: "Q2 2026",
@@ -127,7 +127,7 @@ export default function About() {
             transition={{ delay: 1, duration: 0.8 }}
             className="text-xl md:text-2xl text-foreground/60 max-w-3xl leading-relaxed font-medium mx-auto md:mx-0"
           >
-            Arogna Technologies is a high-performance software laboratory. We bridge the gap between rapid startup innovation and the rock-solid reliability required by industrial-scale ERP and CRM ecosystems.
+            Roanix Technologies is a high-performance software laboratory. We bridge the gap between rapid startup innovation and the rock-solid reliability required by industrial-scale ERP and CRM ecosystems.
           </motion.p>
         </div>
       </section>
@@ -260,7 +260,7 @@ export default function About() {
                     </Magnetic>
                     <Magnetic strength={0.2}>
                       <Link 
-                        href="mailto:hello@arogna.tech"
+                        href="mailto:hello@Roanix.tech"
                         className="flex-1 flex items-center justify-center gap-4 bg-background text-foreground dark:bg-zinc-800 dark:text-white p-8 rounded-4xl font-black text-2xl hover:scale-105 transition-all shadow-xl"
                       >
                         <Mail className="w-8 h-8" />

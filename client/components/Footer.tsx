@@ -11,7 +11,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-2 mb-4">
               <Hexagon className="w-8 h-8 text-primary fill-primary/20" />
               <span className="text-xl font-bold tracking-tight">
-                Arogna <span className="text-primary">Tech</span>
+                Roanix <span className="text-primary">Technologies</span>
               </span>
             </Link>
             <p className="text-foreground/70 text-sm leading-relaxed mb-6">
@@ -72,7 +72,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-foreground/60">
-          <p>© {new Date().getFullYear()} Arogna Technologies. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Roanix Technologies. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="#" className="hover:text-foreground transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-foreground transition-colors">Terms of Service</Link>

@@ -308,7 +308,7 @@ export default function Services() {
              <div className="text-center mb-24">
                 <HelpCircle className="w-16 h-16 text-primary mx-auto mb-8" />
                 <h2 className="text-4xl md:text-7xl font-black tracking-tighter mb-6">Founders &amp; Industries.</h2>
-                <p className="text-xl text-foreground/60 font-medium">Everything you need to know about working with the Arogna squad.</p>
+                <p className="text-xl text-foreground/60 font-medium">Everything you need to know about working with the Roanix squad.</p>
              </div>
              <div className="space-y-4">
                 {faqs.map((faq, idx) => (
@@ -373,7 +373,7 @@ export default function Services() {
                     </Magnetic>
                     <Magnetic strength={0.2}>
                       <Link 
-                        href="mailto:hello@arogna.tech"
+                        href="mailto:hello@Roanix.tech"
                         className="flex-1 flex items-center justify-center gap-4 bg-white/10 backdrop-blur-md border border-white/30 text-white p-8 rounded-4xl font-black text-2xl hover:scale-105 transition-all shadow-xl"
                       >
                         <Mail className="w-8 h-8" />

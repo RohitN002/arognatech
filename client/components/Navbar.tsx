@@ -47,7 +47,7 @@ export function Navbar() {
             <Hexagon className="w-8 h-8 text-primary fill-primary/20" />
           </motion.div>
           <span className="text-xl font-bold tracking-tight">
-            Arogna <span className="text-primary">Technologies</span>
+            Roanix <span className="text-primary">Technologies</span>
           </span>
         </Link>
 

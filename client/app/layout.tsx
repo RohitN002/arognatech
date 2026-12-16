@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arogna Technologies | Building the Future",
-  description: "Empowering businesses through innovative technology solutions with Arogna Technologies.",
+  title: "Roanix Technologies | Building the Future",
+  description: "Empowering businesses through innovative technology solutions with Roanix Technologies.",
 };
 
 export default function RootLayout({
